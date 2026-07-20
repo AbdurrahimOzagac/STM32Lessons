@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;12_ADCGercekSicaklikOkuma/11_ADCGercekDegerVoltajOkuma.ioc&apos; to &apos;12_ADCGercekSicaklikOkuma.ioc&apos;" description="Rename resource &apos;11_ADCGercekDegerVoltajOkuma.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="11_ADCGercekDegerVoltajOkuma.ioc" name="12_ADCGercekSicaklikOkuma.ioc" stamp="1784382584935" updateReferences="true"/>
+</session>

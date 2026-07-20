@@ -1,0 +1,10 @@
+15:19:11 **** Incremental Build of configuration Debug for project 07_ADCConf ****
+make -j16 all 
+arm-none-eabi-size  07_ADCConf.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8152	     12	   1644	   9808	   2650	07_ADCConf.elf
+Finished building: default.size.stdout
+ 
+
+15:19:11 Build Finished. 0 errors, 0 warnings. (took 260ms)
+

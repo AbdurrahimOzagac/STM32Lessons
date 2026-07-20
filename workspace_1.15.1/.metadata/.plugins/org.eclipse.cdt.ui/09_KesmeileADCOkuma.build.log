@@ -1,0 +1,10 @@
+11:13:17 **** Incremental Build of configuration Debug for project 09_KesmeileADCOkuma ****
+make -j16 all 
+arm-none-eabi-size  09_KesmeileADCOkuma.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8476	     12	   1644	  10132	   2794	09_KesmeileADCOkuma.elf
+Finished building: default.size.stdout
+ 
+
+11:13:17 Build Finished. 0 errors, 0 warnings. (took 258ms)
+

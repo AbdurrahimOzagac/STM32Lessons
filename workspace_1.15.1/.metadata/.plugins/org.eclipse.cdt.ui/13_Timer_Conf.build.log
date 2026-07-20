@@ -1,0 +1,10 @@
+13:17:38 **** Incremental Build of configuration Debug for project 13_Timer_Conf ****
+make -j16 all 
+arm-none-eabi-size  13_Timer_Conf.elf 
+   text	   data	    bss	    dec	    hex	filename
+   6784	     12	   1644	   8440	   20f8	13_Timer_Conf.elf
+Finished building: default.size.stdout
+ 
+
+13:17:38 Build Finished. 0 errors, 0 warnings. (took 253ms)
+

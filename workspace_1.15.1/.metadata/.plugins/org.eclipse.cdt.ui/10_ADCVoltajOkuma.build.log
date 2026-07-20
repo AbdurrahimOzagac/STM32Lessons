@@ -1,0 +1,10 @@
+11:24:09 **** Incremental Build of configuration Debug for project 10_ADCVoltajOkuma ****
+make -j16 all 
+arm-none-eabi-size  10_ADCVoltajOkuma.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10356	     12	   1652	  12020	   2ef4	10_ADCVoltajOkuma.elf
+Finished building: default.size.stdout
+ 
+
+11:24:09 Build Finished. 0 errors, 0 warnings. (took 254ms)
+

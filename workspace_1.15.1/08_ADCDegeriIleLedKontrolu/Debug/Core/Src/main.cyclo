@@ -1,0 +1,6 @@
+../Core/Src/main.c:62:9:ReadAdcValue	3
+../Core/Src/main.c:82:5:main	5
+../Core/Src/main.c:148:6:SystemClock_Config	3
+../Core/Src/main.c:192:13:MX_ADC2_Init	3
+../Core/Src/main.c:241:13:MX_GPIO_Init	1
+../Core/Src/main.c:274:6:Error_Handler	1

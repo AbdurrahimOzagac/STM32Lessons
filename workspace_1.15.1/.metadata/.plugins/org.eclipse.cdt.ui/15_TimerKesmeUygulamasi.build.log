@@ -1,0 +1,10 @@
+14:58:52 **** Incremental Build of configuration Debug for project 15_TimerKesmeUygulamasi ****
+make -j16 all 
+arm-none-eabi-size  15_TimerKesmeUygulamasi.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7536	     12	   1644	   9192	   23e8	15_TimerKesmeUygulamasi.elf
+Finished building: default.size.stdout
+ 
+
+14:58:52 Build Finished. 0 errors, 0 warnings. (took 260ms)
+

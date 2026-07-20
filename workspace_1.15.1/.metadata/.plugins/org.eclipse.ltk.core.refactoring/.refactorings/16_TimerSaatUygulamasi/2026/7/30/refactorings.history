@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;16_TimerSaatUygulamasi/15_TimerKesmeUygulamasi.ioc&apos; to &apos;16_TimerSaatUygulamasi.ioc&apos;" description="Rename resource &apos;15_TimerKesmeUygulamasi.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="15_TimerKesmeUygulamasi.ioc" name="16_TimerSaatUygulamasi.ioc" stamp="1784462393268" updateReferences="true"/>
+</session>

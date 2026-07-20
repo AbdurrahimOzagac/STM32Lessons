@@ -1,0 +1,83 @@
+10:28:31 **** Incremental Build of configuration Debug for project 18_DMA_ADC ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "18_DMA_ADC.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Abd\STM32CubeIDE\workspace_1.15.1\18_DMA_ADC\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="18_DMA_ADC.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 18_DMA_ADC.elf
+ 
+arm-none-eabi-size  18_DMA_ADC.elf 
+arm-none-eabi-objdump -h -S 18_DMA_ADC.elf  > "18_DMA_ADC.list"
+   text	   data	    bss	    dec	    hex	filename
+  10016	     12	   1740	  11768	   2df8	18_DMA_ADC.elf
+Finished building: default.size.stdout
+ 
+Finished building: 18_DMA_ADC.list
+ 
+10:29:10 **** Incremental Build of configuration Debug for project 18_DMA_ADC ****
+make -j16 all 
+arm-none-eabi-size  18_DMA_ADC.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10016	     12	   1740	  11768	   2df8	18_DMA_ADC.elf
+Finished building: default.size.stdout
+ 
+11:23:37 **** Build of configuration Debug for project 19_DMA_ADC_Kesme ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "19_DMA_ADC_Kesme.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Abd\STM32CubeIDE\workspace_1.15.1\19_DMA_ADC_Kesme\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="19_DMA_ADC_Kesme.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 19_DMA_ADC_Kesme.elf
+ 
+arm-none-eabi-size  19_DMA_ADC_Kesme.elf 
+arm-none-eabi-objdump -h -S 19_DMA_ADC_Kesme.elf  > "19_DMA_ADC_Kesme.list"
+   text	   data	    bss	    dec	    hex	filename
+  10204	     12	   1748	  11964	   2ebc	19_DMA_ADC_Kesme.elf
+Finished building: default.size.stdout
+ 
+Finished building: 19_DMA_ADC_Kesme.list
+ 
+11:23:42 **** Incremental Build of configuration Debug for project 19_DMA_ADC_Kesme ****
+make -j16 all 
+arm-none-eabi-size  19_DMA_ADC_Kesme.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10204	     12	   1748	  11964	   2ebc	19_DMA_ADC_Kesme.elf
+Finished building: default.size.stdout
+ 
+13:55:23 **** Incremental Build of configuration Debug for project 19_DMA_ADC_Kesme ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:118:29: warning: passing argument 2 of 'HAL_ADC_Start_DMA' from incompatible pointer type [-Wincompatible-pointer-types]
+  118 |   HAL_ADC_Start_DMA(&hadc1, adcData, 2);
+      |                             ^~~~~~~
+      |                             |
+      |                             uint16_t * {aka short unsigned int *}
+In file included from ../Core/Inc/stm32f4xx_hal_conf.h:295,
+                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc.h:594:72: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'uint16_t *' {aka 'short unsigned int *'}
+  594 | HAL_StatusTypeDef HAL_ADC_Start_DMA(ADC_HandleTypeDef *hadc, uint32_t *pData, uint32_t Length);
+      |                                                              ~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "19_DMA_ADC_Kesme.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Abd\STM32CubeIDE\workspace_1.15.1\19_DMA_ADC_Kesme\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="19_DMA_ADC_Kesme.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 19_DMA_ADC_Kesme.elf
+ 
+arm-none-eabi-size  19_DMA_ADC_Kesme.elf 
+arm-none-eabi-objdump -h -S 19_DMA_ADC_Kesme.elf  > "19_DMA_ADC_Kesme.list"
+   text	   data	    bss	    dec	    hex	filename
+  10228	     12	   1748	  11988	   2ed4	19_DMA_ADC_Kesme.elf
+Finished building: default.size.stdout
+ 
+Finished building: 19_DMA_ADC_Kesme.list
+ 
+14:03:45 **** Incremental Build of configuration Debug for project 19_DMA_ADC_Kesme ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "19_DMA_ADC_Kesme.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Abd\STM32CubeIDE\workspace_1.15.1\19_DMA_ADC_Kesme\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="19_DMA_ADC_Kesme.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 19_DMA_ADC_Kesme.elf
+ 
+arm-none-eabi-size  19_DMA_ADC_Kesme.elf 
+arm-none-eabi-objdump -h -S 19_DMA_ADC_Kesme.elf  > "19_DMA_ADC_Kesme.list"
+   text	   data	    bss	    dec	    hex	filename
+  10228	     12	   1748	  11988	   2ed4	19_DMA_ADC_Kesme.elf
+Finished building: default.size.stdout
+ 
+Finished building: 19_DMA_ADC_Kesme.list
+ 
